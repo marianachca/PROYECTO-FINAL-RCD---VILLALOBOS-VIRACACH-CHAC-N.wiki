@@ -1,7 +1,10 @@
 #  1. Metodología 
 
 ## Montaje:
-Para la elaboración de este proyecto se siguió utilizando la topología anteriormente trabajada y desde ese punto se elaboró el resto del montaje. Para la primera sección designada como "campus" se utilizaron 12 PCs, 4 switches, un servidor y un router los cuales fueron posicionados siguiendo la imagen establecida en la guía, que en este caso es una topología en forma de árbol. En modo fisico se conectaron 4 PCs a cada switch (uno de ellos conectado al servidor), que a su vez se conectaron al switch sobrante y este se conectó al router.
+Para la elaboración de este proyecto se siguió utilizando la topología anteriormente trabajada y desde ese punto se elaboró el resto del montaje. Para la primera sección designada como "campus" se utilizaron 12 PCs, 4 switches, un servidor y un router los cuales fueron posicionados siguiendo la imagen establecida en la guía, que en este caso es una topología en forma de árbol. En modo fisico se conectaron 4 PCs a cada switch (uno de ellos conectado al servidor), que a su vez se conectaron al switch sobrante y este se conectó al router. El siguiente paso fue realizar el procedimiento de subneteo de esta sección. 
+
+![image](https://user-images.githubusercontent.com/78554835/199580396-52334a05-9e87-4a0f-94c4-3214c1afd6b3.png)
+
 
 
 ## Configuraciones: 
