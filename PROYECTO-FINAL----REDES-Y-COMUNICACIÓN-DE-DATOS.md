@@ -5,16 +5,11 @@ Para la elaboración de este proyecto se siguió utilizando la topología anteri
 
 ![image](https://user-images.githubusercontent.com/78554835/199580396-52334a05-9e87-4a0f-94c4-3214c1afd6b3.png)
 
-El siguiente paso fue realizar el procedimiento de subneteo de esta sección y asignar los dispositivos a las VLAN creadas.
+El siguiente paso fue realizar el procedimiento de subneteo de esta sección y crear las VLANs y asignar los dispositivos con su respectiva IP.
 
 ![image](https://user-images.githubusercontent.com/78554835/199586103-f4bfa534-90a8-411c-8f0c-60cb67313e56.png)
 
-
-
-
-## Configuraciones: 
-
-
+Se realizó la configuración basica de los switches y routers, se asignarión las IPs y se verificó este procedimiento al igual que la existencia de las VLANs. 
 # 2. Resultados
 
 ## Configuración:
