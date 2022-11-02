@@ -30,3 +30,5 @@ Se realizó la configuración basica de los switches y routers, se asignarión l
 # Recomendaciones
 
 # Referencias
+
+[1] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
