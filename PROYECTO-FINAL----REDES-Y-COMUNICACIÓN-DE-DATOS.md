@@ -75,11 +75,26 @@ Por último la red requirio un servidor DNS al cual se le habilitó el servicio 
 
 ## Flujo bidireccional de datos generado al acceder a la página alojada en el servidor Web 
 
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 02" src="https://user-images.githubusercontent.com/78554835/199792160-75cf4a34-1758-4778-b002-e94191eafb96.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 08" src="https://user-images.githubusercontent.com/78554835/199792178-0632f0c7-695e-4c83-b3b8-cccb017d3288.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 21" src="https://user-images.githubusercontent.com/78554835/199792188-6b598a3b-3c72-4325-803e-08d0a4404a3a.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 30" src="https://user-images.githubusercontent.com/78554835/199792200-5aa356fc-ab41-4bf1-a2a9-8b047ad8c191.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 41" src="https://user-images.githubusercontent.com/78554835/199792205-bed63cdd-a237-4fe0-86d3-c9115f6d8ae2.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 45" src="https://user-images.githubusercontent.com/78554835/199792221-41ade881-6a3d-4031-8bf1-40b40f26dd2d.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 25 48" src="https://user-images.githubusercontent.com/78554835/199792242-e8361f9f-6619-42dc-8d7d-af8af36e912f.png">
+
+
+
 ## Flujo bidireccional de datos generado al acceder desde los nodos terminales a la interfaz gráfica de gestión de los dispositivos IoT
 
-## Flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP 
+<img width="960" alt="Captura de pantalla 2022-11-03 12 40 29" src="https://user-images.githubusercontent.com/78554835/199796843-26701e50-4a0d-48b7-a651-0a9df2fa0ea3.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 40 41" src="https://user-images.githubusercontent.com/78554835/199796978-3662dfbd-3312-4bf8-a777-0eb04646dffb.png">
+<img width="960" alt="Captura de pantalla 2022-11-03 12 41 08" src="https://user-images.githubusercontent.com/78554835/199797027-1d8d726c-fdad-4cfc-a0c6-a5255cbb248e.png">
+![image](https://user-images.githubusercontent.com/78554835/199797109-3666f8c7-88f7-40f7-b39c-83a920d2da29.png)
 
-## flujo bidireccional de datos generado por los PCs de la red “Campus” al conectarse con el servidor socket-TCP corriendo en el Servidor Web
+
+## Flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP y al conectarse con el servidor socket-TCP corriendo en el Servidor Web
+
 
 # Conclusiones
 
