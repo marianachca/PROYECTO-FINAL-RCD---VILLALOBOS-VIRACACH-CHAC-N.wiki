@@ -18,6 +18,7 @@ Se realizó la configuración basica de los switches y routers, se asignarión l
 
 ![image](https://user-images.githubusercontent.com/78554835/199610466-c89ca525-40ca-4ed6-9839-b2c4df055adf.png)
 
+Para continuar se agregaron dos routers adicionales como parte central de la topología conectados por cable serial para lo que se tuvo que configurar el protocolo RIPv2, el cual se utiliza para intercambio de información de direcciones IP en tablas de enturamiento. Para esto añadimos los comandos necesarios en la consola de los tres routers. 
 
 # 2. Resultados
 
