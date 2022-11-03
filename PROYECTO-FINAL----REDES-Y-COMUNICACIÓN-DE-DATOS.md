@@ -110,11 +110,12 @@ Al correr los sockets el mensaje se dirige al servidor y verifica si esta funcio
 
 # Conclusiones
 
-Este proyecto fue realizado de manera exitosa luego de distintas dificultades en el cableado estructurado y el establecimiento del protocolo DHCP. Esta practica nos permitio practicar y elaborar a fondo los conceptos vistos durante el semestre suministrandonos habilidades necesarias para simulación de redes y sus componentes.
+Apesar de las adversidades, encontramos la solución para los distintos problemas y de esta forma, este proyecto fue realizado de manera exitosa luego de distintas dificultades en el cableado estructurado y el establecimiento del protocolo DHCP. Esta practica nos permitio practicar y elaborar a fondo los conceptos vistos durante el semestre suministrandonos habilidades necesarias para simulación de redes y sus componentes.
 
 # Recomendaciones
 
-La única dificultad presentada fue que debido a problemas de comunicación y comprensión s omitio en primer lugar la sala de cableado establecida por el docente y se realizo desde cero, por lo que se tuvo que comenzar el proyecto de nuevo una vez que ya se había terminado.
+La única dificultad presentada fue que debido a problemas de comunicación y comprensión, se omitio en primer lugar la sala de cableado establecida por el docente y se realizo desde cero, por lo que se tuvo que comenzar el proyecto de nuevo una vez que ya se había terminado.
+De igual forma hubo distintos problemas tecnicas en la configuración de distintos routers como por el ejemplo la configuración RIP en ellos, su solución fue establecer la versión 2.
 
 # Referencias
 
