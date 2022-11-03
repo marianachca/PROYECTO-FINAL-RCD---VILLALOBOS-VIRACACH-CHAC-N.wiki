@@ -75,6 +75,8 @@ Por último la red requirio un servidor DNS al cual se le habilitó el servicio 
 
 ## Flujo bidireccional de datos generado al acceder a la página alojada en el servidor Web 
 
+En este problema se observó que el mensaje sale desde el PC y sigue el camino por los routers, se devuelve y se reenvía al router proveedor, sigue los seridores y es rechazado por falta de información de la IP. Este envía la información necesaria y ahí se devuelve la información solicitada al servidor.
+
 <img width="960" alt="Captura de pantalla 2022-11-03 12 25 02" src="https://user-images.githubusercontent.com/78554835/199792160-75cf4a34-1758-4778-b002-e94191eafb96.png">
 <img width="960" alt="Captura de pantalla 2022-11-03 12 25 08" src="https://user-images.githubusercontent.com/78554835/199792178-0632f0c7-695e-4c83-b3b8-cccb017d3288.png">
 <img width="960" alt="Captura de pantalla 2022-11-03 12 25 21" src="https://user-images.githubusercontent.com/78554835/199792188-6b598a3b-3c72-4325-803e-08d0a4404a3a.png">
@@ -95,6 +97,10 @@ Por último la red requirio un servidor DNS al cual se le habilitó el servicio 
 
 ## Flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP y al conectarse con el servidor socket-TCP corriendo en el Servidor Web
 
+La laptop se comunica con el HG y este envía un mensaje TCP a todos los dispositivos que estan conectados, repite este procedimiento con un HTTP. Los dispositivos responden con un mensaje TCP y el HG repite el paso anterior para empezar a detectarlos.
+
+
+Al correr los sockets el mensaje se dirige al servidor y verifica si esta funcioando en otros dispositivos, este imprime la palabra "true" y procede a enviar el siguiente mensaje.
 
 
 <img width="960" alt="Captura de pantalla 2022-11-03 12 57 16" src="https://user-images.githubusercontent.com/78554835/199800058-8db6fe37-ddf1-4e53-982c-3cbb9f772e1b.png">
@@ -103,7 +109,11 @@ Por último la red requirio un servidor DNS al cual se le habilitó el servicio 
 
 # Conclusiones
 
+Este proyecto fue realizado de manera exitosa luego de distintas dificultades en el cableado estructurado y el establecimiento del protocolo DHCP. Esta practica nos permitio practicar y elaborar a fondo los conceptos vistos durante el semestre suministrandonos habilidades necesarias para simulación de redes y sus componentes.
+
 # Recomendaciones
+
+La única dificultad presentada fue que debido a problemas de comunicación y comprensión s omitio en primer lugar la sala de cableado establecida por el docente y se realizo desde cero, por lo que se tuvo que comenzar el proyecto de nuevo una vez que ya se había terminado.
 
 # Referencias
 
