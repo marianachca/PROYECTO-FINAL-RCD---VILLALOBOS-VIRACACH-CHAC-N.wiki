@@ -9,17 +9,24 @@ Para la elaboración de este proyecto se siguió utilizando la topología anteri
 
 ![image](https://user-images.githubusercontent.com/78554835/199668765-e4d8fef6-b31c-495e-bd55-b44596d2b5e6.png)
 
-Se realizó la configuración basica de los switches y routers, se asignarión las IPs y se verificó este procedimiento al igual que la existencia de las VLANs. 
+Se realizó la configuración basica de los switches y routers, se asignarión las IP y se verificó este procedimiento al igual que la existencia de las VLANs. 
+Para continuar se agregaron dos routers adicionales como parte central de la topología conectados por cable serial para lo que se tuvo que configurar el protocolo RIPv2, el cual se utiliza para intercambio de información de direcciones IP en tablas de enturamiento. Para esto añadimos los comandos necesarios en la consola de los tres routers. 
+
+Para la configuración de la red WAN se utilizó uno de los routers adicionales como proveedor de internet asignandole la IP establecida luego del proceso de subneteo:
 
 **Subneteo WAN**
 
 ![image](https://user-images.githubusercontent.com/78554835/199642075-95bb5dd3-c319-4015-a9b8-433efcfaf52b.png)
 
+De esta manera se conectó a la nube. Continuando con la nube, se conectó por el otro extremo al cable modem de la casa IoT, a su vez este se conectó al Home Gataeway y este último a un PC. Despues de esto, los dispositivos inteligentes como el smartphone, la lampara, el ventilador, la puerta del garaje, ventana, puerta, laptop, cafetera y webcam fueron conectados automaticamente por Wi-Fi.
+
+Para la red de oficina se utilizó uno de los routers conectados al proveedor para conectar nuevamente a otr router, este se conectó a un multilayer switch que su vez estaba conectado a un PC, un servidor, un WLC y un access point. El resto de dispositivos como smartphone, laptops y tablet se conetaron al acces point por medio de Wi-Fi.
+
 **Subneteo LAN**
 
 ![image](https://user-images.githubusercontent.com/78554835/199610466-c89ca525-40ca-4ed6-9839-b2c4df055adf.png)
 
-Para continuar se agregaron dos routers adicionales como parte central de la topología conectados por cable serial para lo que se tuvo que configurar el protocolo RIPv2, el cual se utiliza para intercambio de información de direcciones IP en tablas de enturamiento. Para esto añadimos los comandos necesarios en la consola de los tres routers. 
+Por último la red requirio un servidor DNS al cual se le habilitó el servicio DNS con el nombre de la pagina "jmj.net" y la IP establecida. Para el servidor web se activó el servicio HTTP añadiendo el codigo HTML de la pagina. Estos servidores se conectaron a un switch y este al router proveedor.
 
 # 2. Resultados
 
