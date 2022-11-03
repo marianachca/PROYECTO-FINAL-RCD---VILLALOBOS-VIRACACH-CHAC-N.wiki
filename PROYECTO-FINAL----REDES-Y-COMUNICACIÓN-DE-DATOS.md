@@ -96,6 +96,11 @@ Por último la red requirio un servidor DNS al cual se le habilitó el servicio 
 ## Flujo bidireccional de datos generado por los PCs de la red “Campus” al ejecutar el script cliente basado en socket TCP y al conectarse con el servidor socket-TCP corriendo en el Servidor Web
 
 
+
+<img width="960" alt="Captura de pantalla 2022-11-03 12 57 16" src="https://user-images.githubusercontent.com/78554835/199800058-8db6fe37-ddf1-4e53-982c-3cbb9f772e1b.png">
+![image](https://user-images.githubusercontent.com/78554835/199800027-e06d44b2-e000-4d8c-850a-16ccf67fba3c.png)
+
+
 # Conclusiones
 
 # Recomendaciones
