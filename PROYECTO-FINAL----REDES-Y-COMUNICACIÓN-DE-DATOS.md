@@ -23,8 +23,46 @@ Para continuar se agregaron dos routers adicionales como parte central de la top
 
 # 2. Resultados
 
-## Configuración:
-## Verificación de funcionamiento:
+### Comunicación entre usuarios de la misma VLAN
+
+![4558c0af-4e34-42eb-842f-3e65af3ad468](https://user-images.githubusercontent.com/78554835/199779797-20c6d4ad-659c-49b0-b49a-17599026d628.jpg)
+
+### Comunicación entre usuarios de distintas VLAN
+
+![83c1c995-0932-4b90-aca3-7125b3b3b43b](https://user-images.githubusercontent.com/78554835/199779890-9a826911-99fb-4e44-813b-fae2f4e64dd1.jpg)
+
+### Verificación RIPv2
+
+![862fe5c7-8069-4e2e-882f-afd48bc8d025](https://user-images.githubusercontent.com/78554835/199780051-627fedb0-9421-4aa2-a578-6d61bbb4ac40.jpg)
+
+### Configuración DHCP 
+
+![c9a137f0-dc55-47d1-a5dd-a08e7b6e93f8](https://user-images.githubusercontent.com/78554835/199780259-ec9f85e8-8afd-421c-8109-89198cc77a13.jpg)
+
+### Creación de VLANs de "Oficinas"
+
+![0800b065-13b1-49ab-b7ba-d90bb86800b8](https://user-images.githubusercontent.com/78554835/199780418-294176c6-3d58-4100-8609-7fd443cff2cf.jpg)
+
+### Pagina por el servidor DNS
+
+![7377f2f4-4999-4554-9425-71574cbad1f0](https://user-images.githubusercontent.com/78554835/199780759-4fbb3ca7-6274-469f-916e-2c922a62a63b.jpg)
+
+### Resultado de html 
+
+![d92b012b-3cc2-4845-8775-d3ca70fe2242](https://user-images.githubusercontent.com/78554835/199780890-ef9e0dd2-e68c-4992-962b-582bdff2df28.jpg)
+![0c91bb75-073d-4465-a3fc-4ac8fb4c1ea3](https://user-images.githubusercontent.com/78554835/199780906-05578aa9-5bf3-40fe-99ed-7d30a4440a38.jpg)
+
+### Interfaz grafica desde laptop
+
+![03ce12c0-673d-49c4-9756-5f3658d49f30](https://user-images.githubusercontent.com/78554835/199781121-2175c0ab-d71a-4de8-ae1c-4e9f333c1cfb.jpg)
+
+### Red IoT
+
+![840de051-aa90-4a6c-9a5e-4504bf695ae1](https://user-images.githubusercontent.com/78554835/199781214-8a1f5e8a-e463-42d0-b652-9258673d6a24.jpg)
+
+### Programación de socket-TCP
+
+![6bdf5d79-618b-4a4f-8d4c-8e09f5359e59](https://user-images.githubusercontent.com/78554835/199781480-4a982cb8-d788-463a-b9ea-0fbe9607f1d7.jpg)
 
 # 3. Analisis
 
