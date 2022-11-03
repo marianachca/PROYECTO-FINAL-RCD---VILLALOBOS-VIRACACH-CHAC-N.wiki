@@ -20,7 +20,7 @@ Para la configuración de la red WAN se utilizó uno de los routers adicionales 
 
 De esta manera se conectó a la nube. Continuando con la nube, se conectó por el otro extremo al cable modem de la casa IoT, a su vez este se conectó al Home Gataeway y este último a un PC. Despues de esto, los dispositivos inteligentes como el smartphone, la lampara, el ventilador, la puerta del garaje, ventana, puerta, laptop, cafetera y webcam fueron conectados automaticamente por Wi-Fi.
 
-Para la red de oficina se utilizó uno de los routers conectados al proveedor para conectar nuevamente a otr router, este se conectó a un multilayer switch que su vez estaba conectado a un PC, un servidor, un WLC y un access point. El resto de dispositivos como smartphone, laptops y tablet se conetaron al acces point por medio de Wi-Fi.
+Para la red de oficina se utilizó uno de los routers conectados al proveedor para conectar nuevamente a otro router, este se conectó a un multilayer switch que su vez estaba conectado a un PC, un servidor, un WLC y un access point. El resto de dispositivos como smartphone, laptops y tablet se conetaron al acces point por medio de Wi-Fi.
 
 **Subneteo LAN**
 
