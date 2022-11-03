@@ -120,4 +120,5 @@ La única dificultad presentada fue que debido a problemas de comunicación y co
 
 [1] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
 [2] Reyes, J. (2017, 16 marzo). CONFIGURACION DE RIP VERSION 2. Sistemas Informática & Electrónica. https://jossjack.wordpress.com/2017/03/16/configuracion-de-rip-version-2/
+
 [3] Networking Essentials - Cisco
