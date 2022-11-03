@@ -7,7 +7,7 @@ Para la elaboración de este proyecto se siguió utilizando la topología anteri
 
 ![image](https://user-images.githubusercontent.com/78554835/199609730-b3fc17bc-458e-4e69-919f-c0bbe9c63b7a.png)
 
-![image](https://user-images.githubusercontent.com/78554835/199586103-f4bfa534-90a8-411c-8f0c-60cb67313e56.png)
+![image](https://user-images.githubusercontent.com/78554835/199668765-e4d8fef6-b31c-495e-bd55-b44596d2b5e6.png)
 
 Se realizó la configuración basica de los switches y routers, se asignarión las IPs y se verificó este procedimiento al igual que la existencia de las VLANs. 
 
