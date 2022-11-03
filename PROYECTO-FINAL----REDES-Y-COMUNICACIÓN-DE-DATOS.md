@@ -104,7 +104,8 @@ Al correr los sockets el mensaje se dirige al servidor y verifica si esta funcio
 
 
 <img width="960" alt="Captura de pantalla 2022-11-03 12 57 16" src="https://user-images.githubusercontent.com/78554835/199800058-8db6fe37-ddf1-4e53-982c-3cbb9f772e1b.png">
-![image](https://user-images.githubusercontent.com/78554835/199800027-e06d44b2-e000-4d8c-850a-16ccf67fba3c.png)
+
+![image](https://user-images.githubusercontent.com/78554835/199807330-5aeef244-bdb3-4c2a-861c-c54671358a34.png)
 
 
 # Conclusiones
